@@ -64,10 +64,10 @@ dependencies {
     fillerImplementation "ch.qos.logback:logback-classic:$logbackVersion"
     fillerImplementation 'junit:junit:4.13.2'
     fillerImplementation "org.codehaus.groovy:groovy-all:3.0.25"
-    fillerImplementation 'org.awaitility:awaitility:4.3.0'
+    fillerImplementation 'org.awaitility:awaitility:4.4.0'
     fillerImplementation 'org.assertj:assertj-core:3.27.7'
 
-    enginetestImplementation 'org.awaitility:awaitility:4.3.0'
+    enginetestImplementation 'org.awaitility:awaitility:4.4.0'
     enginetestImplementation 'org.assertj:assertj-core:3.27.7'
     enginetestImplementation("org.spockframework:spock-junit4:2.3-groovy-3.0")
     enginetestImplementation("org.spockframework:spock-core:2.3-groovy-3.0")
